@@ -12,9 +12,11 @@
 
 <img src="assets/header-about.svg" alt="About" width="100%">
 
-I'm a **gameplay programmer** working in **Unity (C#)**. I like building the systems players touch every second: controllers, cameras, interactions, and the data-driven logic that ties a game together.
-
-Final-year **Game Development and Design** student at URJC in Madrid (graduating June 2027). I work in **Scrum teams** with Git LFS, Fork and FMOD, and speak Spanish (native) and English (C1).
+<p align="center">
+  Unity (C#) gameplay programmer and final-year Game Development and Design student at URJC, Madrid.
+  <br>
+  On two ranked game jam teams I built the player controller, camera, interaction and inventory systems.
+</p>
 
 <img src="assets/highlights.svg" alt="2 games shipped · Top 20% of 2,000+ entries · Teams of 10–14" width="100%">
 
@@ -73,13 +75,13 @@ Final-year **Game Development and Design** student at URJC in Madrid (graduating
 
 <img src="assets/header-stack.svg" alt="Tech stack" width="100%">
 
-<table width="100%">
-  <tr>
-    <td align="center" width="25%"><sub><b>ENGINES</b></sub><br><br><img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" alt="Unity, Unreal Engine"></td>
-    <td align="center" width="45%"><sub><b>LANGUAGES</b></sub><br><br><img src="https://skillicons.dev/icons?i=cs,cpp,c,py,lua&theme=dark" alt="C#, C++, C, Python, Lua"><br><sub>also Java · JavaScript · HLSL · SQL · HTML/CSS</sub></td>
-    <td align="center" width="30%"><sub><b>TOOLS</b></sub><br><br><img src="https://skillicons.dev/icons?i=git,github,visualstudio&theme=dark" alt="Git, GitHub, Visual Studio"><br><sub>also Git LFS · Fork · FMOD · Jira · Trello</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity,unreal,cs,cpp,c,py,lua,git,github,visualstudio&theme=dark&perline=10" alt="Unity, Unreal Engine, C#, C++, C, Python, Lua, Git, GitHub, Visual Studio">
+</p>
+
+<p align="center">
+  <sub>Also: Blueprints · HLSL · Java · JavaScript · SQL · Git LFS · Fork · FMOD · Jira · Trello</sub>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Gameplay_Systems-2a1a4a?style=flat-square" alt="Gameplay Systems">
@@ -98,8 +100,11 @@ Final-year **Game Development and Design** student at URJC in Madrid (graduating
 <img src="assets/header-now.svg" alt="Currently" width="100%">
 
 <!-- Edit this to whatever you are working on right now -->
-- Learning **Unreal Engine 5 with C++**: gameplay framework, components and Blueprint/C++ integration
-- Getting ready for the next game jam
+<p align="center">
+  Learning <b>Unreal Engine 5 with C++</b>: gameplay framework, components and Blueprint/C++ integration.
+  <br>
+  Getting ready for the next game jam.
+</p>
 
 <br>
 
