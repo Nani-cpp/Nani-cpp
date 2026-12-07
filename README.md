@@ -4,23 +4,25 @@
 </picture>
 
 <p align="center">
-  <a href="https://nani-cpp.github.io"><img src="https://img.shields.io/badge/Portfolio-nani--cpp.github.io-7c3aed?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/daniela-tocino-jim%C3%A9nez"><img src="https://img.shields.io/badge/LinkedIn-Daniela_Tocino-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://nani-cpp.itch.io"><img src="https://img.shields.io/badge/itch.io-nani--cpp-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io"></a>
+  <a href="https://nani-cpp.github.io"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" height="36"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/daniela-tocino-jim%C3%A9nez"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="36"></a>
+  &nbsp;
+  <a href="https://nani-cpp.itch.io"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" height="36"></a>
 </p>
 
-### Hi, I'm Daniela 👋
+### Hi, I'm Daniela
 
 I build **gameplay systems in Unity (C#)**: player controllers, cameras, interactions and data-driven game logic, in team game jams.
 
-- 🎓 Final-year **Game Development and Design** student at URJC, Madrid (graduating Jun 2027)
-- 🏆 **Two ranked game jam releases** in 2026, with teams of 10–14 people
-- 🤝 Used to **Agile/Scrum** teams and pipelines with Git LFS, Fork and FMOD
-- 🌍 Spanish (native) · English (C1 Advanced)
+- Final-year **Game Development and Design** student at URJC, Madrid (graduating Jun 2027)
+- **Two ranked game jam releases** in 2026, with teams of 10–14 people
+- Used to **Agile/Scrum** teams and pipelines with Git LFS, Fork and FMOD
+- Spanish (native) · English (C1 Advanced)
 
 ---
 
-### 🎮 Featured games
+### Featured games
 
 <table>
   <tr>
@@ -31,7 +33,7 @@ I build **gameplay systems in Unity (C#)**: player controllers, cameras, interac
       <h4><a href="https://zxmbi.itch.io/who-is-killing-me">Who Is Killing Me?</a></h4>
       <sub>3D mystery · Brackeys Game Jam 2026.2 · 7 days · 14-person team</sub>
       <br><br>
-      <b>🏅 400th of 2,000+ entries (top 20%)</b>
+      <b>400th of 2,000+ entries (top 20%)</b>
       <br><br>
       <b>My role:</b> gameplay & interaction programmer (1 of 5 programmers)
       <ul>
@@ -44,7 +46,7 @@ I build **gameplay systems in Unity (C#)**: player controllers, cameras, interac
       <img src="https://img.shields.io/badge/FMOD-333?style=flat-square" alt="FMOD">
       <img src="https://img.shields.io/badge/Git_LFS-F05032?style=flat-square&logo=git&logoColor=white" alt="Git LFS">
       <br><br>
-      <a href="https://zxmbi.itch.io/who-is-killing-me"><b>▶ Play in browser</b></a>
+      <a href="https://zxmbi.itch.io/who-is-killing-me"><b>Play free on itch.io (browser &amp; Windows)</b></a>
     </td>
   </tr>
   <tr>
@@ -55,7 +57,7 @@ I build **gameplay systems in Unity (C#)**: player controllers, cameras, interac
       <h4><a href="https://zxmbi.itch.io/onyon-rescue">On'yo(n) Rescue</a></h4>
       <sub>2D pixel-art platformer · Girly Game Jam #4 · 9 days · 10-person team</sub>
       <br><br>
-      <b>🏅 33rd of 81 entries</b>, with strong feedback from the itch.io community
+      <b>33rd of 81 entries</b>, with strong feedback from the itch.io community
       <br><br>
       <b>My role:</b> gameplay programmer (1 of 4 programmers)
       <ul>
@@ -68,14 +70,14 @@ I build **gameplay systems in Unity (C#)**: player controllers, cameras, interac
       <img src="https://img.shields.io/badge/HLSL_Shaders-7c3aed?style=flat-square" alt="Shaders">
       <img src="https://img.shields.io/badge/FMOD-333?style=flat-square" alt="FMOD">
       <br><br>
-      <a href="https://zxmbi.itch.io/onyon-rescue"><b>▶ Play in browser</b></a>
+      <a href="https://zxmbi.itch.io/onyon-rescue"><b>Play free on itch.io (browser &amp; Windows)</b></a>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Tech stack
+### Tech stack
 
 **Engines**
 <br>
@@ -99,11 +101,11 @@ I build **gameplay systems in Unity (C#)**: player controllers, cameras, interac
 
 ---
 
-### 🔭 Currently building
+### Currently building
 
 <!-- Edit this to whatever you are working on right now -->
 - Learning **Unreal Engine 5 with C++**: gameplay framework, components and Blueprint/C++ integration
-- Preparing for the next game jam 🎮
+- Preparing for the next game jam
 
 ---
 
