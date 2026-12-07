@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1430"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a78bfa" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+
+  <!-- pixel accents -->
+  <g fill="#a78bfa">
+    <rect x="1010" y="56" width="16" height="16" opacity="0.9"/>
+    <rect x="1034" y="56" width="16" height="16" opacity="0.5"/>
+    <rect x="1034" y="80" width="16" height="16" opacity="0.9"/>
+    <rect x="1058" y="80" width="16" height="16" opacity="0.3"/>
+    <rect x="1058" y="104" width="16" height="16" opacity="0.7"/>
+  </g>
+  <g fill="#f472b6">
+    <rect x="1090" y="150" width="16" height="16" opacity="0.8"/>
+    <rect x="1114" y="150" width="16" height="16" opacity="0.4"/>
+    <rect x="1114" y="174" width="16" height="16" opacity="0.8"/>
+  </g>
+
+  <!-- controller glyph -->
+  <g transform="translate(880 92)" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linejoin="round" opacity="0.85">
+    <path d="M20 10h60c14 0 22 10 24 26l4 30c1 10-9 16-17 9l-15-13H24L9 75c-8 7-18 1-17-9l4-30C-2 20 6 10 20 10z"/>
+    <path d="M26 34v18M17 43h18" stroke-linecap="round"/>
+    <circle cx="70" cy="38" r="4" fill="#f472b6" stroke="none"/>
+    <circle cx="82" cy="48" r="4" fill="#f472b6" stroke="none"/>
+  </g>
+
+  <text x="64" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f0f6fc">Daniela Tocino Jiménez</text>
+  <text x="66" y="156" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#a78bfa">Junior Gameplay Programmer</text>
+  <text x="66" y="200" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8b949e">Unity · C# · C++ · Unreal Engine · Shaders &amp; VFX</text>
+</svg>
