@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1017"/>
+      <stop offset="1" stop-color="#141623"/>
+    </linearGradient>
+    <style>
+      .big { font: 800 46px 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .lbl { font: 600 17px Consolas, Menlo, monospace; letter-spacing: 1.5px; fill: #94a3b8; }
+      .sub { font: 19px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    </style>
+  </defs>
+
+  <!-- card 1 -->
+  <g>
+    <rect x="1" y="1" width="380" height="148" rx="14" fill="url(#c)" stroke="#262a3a"/>
+    <rect x="1" y="1" width="6" height="148" rx="3" fill="#7c5cff"/>
+    <text x="32" y="40" class="lbl">GAMES SHIPPED</text>
+    <text x="32" y="92" class="big" fill="#f5f6f8">2</text>
+    <text x="32" y="124" class="sub">ranked game jam releases in 2026</text>
+  </g>
+
+  <!-- card 2 -->
+  <g transform="translate(410 0)">
+    <rect x="1" y="1" width="380" height="148" rx="14" fill="url(#c)" stroke="#262a3a"/>
+    <rect x="1" y="1" width="6" height="148" rx="3" fill="#7c5cff"/>
+    <text x="32" y="40" class="lbl">BEST RANKING</text>
+    <text x="32" y="92" class="big" fill="#f5f6f8">Top 20%</text>
+    <text x="32" y="124" class="sub">of 2,000+ entries · Brackeys Jam</text>
+  </g>
+
+  <!-- card 3 -->
+  <g transform="translate(820 0)">
+    <rect x="1" y="1" width="378" height="148" rx="14" fill="url(#c)" stroke="#262a3a"/>
+    <rect x="1" y="1" width="6" height="148" rx="3" fill="#7c5cff"/>
+    <text x="32" y="40" class="lbl">TEAM SIZE</text>
+    <text x="32" y="92" class="big" fill="#f5f6f8">10–14</text>
+    <text x="32" y="124" class="sub">people per team, Scrum on Trello</text>
+  </g>
+</svg>
